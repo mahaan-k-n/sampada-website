@@ -1360,3 +1360,23 @@ ul, ol { margin: 0; padding: 0; }
 .related { display: grid; gap: 0.6rem; }
 .related li::marker { content: none; }
 .page-note { margin: 1.5rem 0 0; font-size: 0.925rem; color: var(--ink-soft); }
+
+/* ==========================================================================
+   Phone polish
+   ========================================================================== */
+@media (max-width: 767px) {
+  /* The sticky bottom bar already has Call + WhatsApp: drop the header Call
+     so the name fits on two lines */
+  .header-actions .btn-call { display: none; }
+  .brand-name { max-width: none; font-size: 1.05rem; }
+  .lang-toggle button { min-height: 40px; }
+
+  /* Info chips wrap instead of running off the screen */
+  .hero--scene .trust-pills { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; }
+
+  /* Comfortable tap targets */
+  .related .text-link { min-height: 44px; }
+}
+@media (max-width: 380px) {
+  .brand-name { font-size: 0.95rem; }
+}
